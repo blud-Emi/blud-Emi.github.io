@@ -7,7 +7,7 @@ const env = loadEnv(process.env.NODE_ENV || 'production', process.cwd(), '');
 const site = env.SITE_URL || 'http://localhost:4321';
 
 export default defineConfig({
-  site,
+  site,'https://blud-Emi.github.io'
   base: env.SITE_BASE || new URL(site).pathname,
   trailingSlash: 'always',
   compressHTML: true,
